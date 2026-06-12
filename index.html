@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="アートメイク専門クリニック。骨格に合わせた自然なデザインで、すっぴんでも自信が持てる美しさを。眉・リップ・アイラインのアートメイクなら当クリニックへ。">
+  <meta name="keywords" content="アートメイク, 眉アートメイク, リップアートメイク, アイラインアートメイク, 美容クリニック">
+  <meta property="og:title" content="ARTE BEAUTÉ | アートメイク専門クリニック">
+  <meta property="og:description" content="すっぴんに、自信を。自然で洗練された私らしい美しさを。">
+  <title>ARTE BEAUTÉ | アートメイク専門クリニック</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Noto+Serif+JP:wght@200;300;400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#" class="header__logo">
+        <span class="header__logo-en">ARTE BEAUTÉ</span>
+        <span class="header__logo-ja">アートメイク専門クリニック</span>
+      </a>
+      <nav class="header__nav" id="nav">
+        <ul class="header__nav-list">
+          <li><a href="#about">特徴</a></li>
+          <li><a href="#menu">メニュー</a></li>
+          <li><a href="#reason">選ばれる理由</a></li>
+          <li><a href="#cta" class="header__nav-cta">ご予約</a></li>
+        </ul>
+      </nav>
+      <button class="header__menu-btn" id="menuBtn" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero__inner">
+
+      <!-- 左テキストエリア -->
+      <div class="hero__text fade-in">
+        <p class="hero__sub-copy">すっぴんに、自信を。</p>
+        <h1 class="hero__main-copy">
+          自然で洗練された、<br>私らしい美しさを。
+        </h1>
+        <p class="hero__en">Artmake</p>
+        <p class="hero__desc">アートメイクで毎日のメイクを、もっと自由に。</p>
+        <div class="hero__btns">
+          <a href="#cta" class="btn btn--primary float-btn">WEB予約はこちら</a>
+          <a href="#cta" class="btn btn--line">LINE相談はこちら</a>
+        </div>
+      </div>
+
+      <!-- 右画像エリア -->
+      <div class="hero__image fade-in fade-in--delay">
+        <div class="hero__image-wrap">
+          <!-- 差し替え用ダミー画像 -->
+          <div class="hero__image-placeholder">
+            <img src="images/image-1781224473425.webp" alt="アートメイク施術中の女性" class="hero__photo">
+          </div>
+          <!-- 装飾エレメント -->
+          <div class="hero__deco hero__deco--circle"></div>
+          <div class="hero__deco hero__deco--line"></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 背景装飾 -->
+    <div class="hero__bg-deco"></div>
+    <div class="hero__scroll-hint">
+      <span>scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT / 特徴 ========== -->
+  <section class="about" id="about">
+    <div class="about__inner container">
+      <div class="section-header fade-in">
+        <p class="section-label">Feature</p>
+        <h2 class="section-title">アートメイクの<br class="sp-only">3つの魅力</h2>
+      </div>
+      <div class="about__grid">
+
+        <div class="about__card fade-in">
+          <div class="about__icon">
+            <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="30" cy="30" r="28" fill="#f5efe8" stroke="#c8ab8e" stroke-width="1"/>
+              <!-- 花びら -->
+              <ellipse cx="30" cy="16" rx="5" ry="9" fill="#c8ab8e" opacity="0.7"/>
+              <ellipse cx="30" cy="44" rx="5" ry="9" fill="#c8ab8e" opacity="0.7"/>
+              <ellipse cx="16" cy="30" rx="9" ry="5" fill="#c8ab8e" opacity="0.7"/>
+              <ellipse cx="44" cy="30" rx="9" ry="5" fill="#c8ab8e" opacity="0.7"/>
+              <ellipse cx="19" cy="19" rx="5" ry="9" fill="#c8ab8e" opacity="0.5" transform="rotate(-45 19 19)"/>
+              <ellipse cx="41" cy="41" rx="5" ry="9" fill="#c8ab8e" opacity="0.5" transform="rotate(-45 41 41)"/>
+              <ellipse cx="41" cy="19" rx="5" ry="9" fill="#c8ab8e" opacity="0.5" transform="rotate(45 41 19)"/>
+              <ellipse cx="19" cy="41" rx="5" ry="9" fill="#c8ab8e" opacity="0.5" transform="rotate(45 19 41)"/>
+              <circle cx="30" cy="30" r="7" fill="#9f7d63" opacity="0.6"/>
+            </svg>
+          </div>
+          <h3 class="about__card-title">自然で美しい</h3>
+          <p class="about__card-text">お客様の骨格・肌色・ライフスタイルに合わせたデザインで、自分らしい自然な美しさを引き出します。</p>
+        </div>
+
+        <div class="about__card fade-in fade-in--delay1">
+          <div class="about__icon">
+            <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="30" cy="30" r="28" fill="#f5efe8" stroke="#c8ab8e" stroke-width="1"/>
+              <!-- 時計 -->
+              <circle cx="30" cy="30" r="14" fill="none" stroke="#c8ab8e" stroke-width="1.5"/>
+              <line x1="30" y1="30" x2="30" y2="19" stroke="#9f7d63" stroke-width="2" stroke-linecap="round"/>
+              <line x1="30" y1="30" x2="38" y2="34" stroke="#c8ab8e" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="30" cy="30" r="2" fill="#9f7d63"/>
+              <!-- きらめき -->
+              <line x1="46" y1="14" x2="46" y2="10" stroke="#c8ab8e" stroke-width="1.5" stroke-linecap="round"/>
+              <line x1="44" y1="16" x2="48" y2="16" stroke="#c8ab8e" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="about__card-title">時短でラクに</h3>
+          <p class="about__card-text">毎朝のメイク時間を大幅に短縮。忙しい毎日でも、目覚めた瞬間から美しい状態をキープできます。</p>
+        </div>
+
+        <div class="about__card fade-in fade-in--delay2">
+          <div class="about__icon">
+            <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="30" cy="30" r="28" fill="#f5efe8" stroke="#c8ab8e" stroke-width="1"/>
+              <!-- 顔シルエット -->
+              <ellipse cx="30" cy="28" rx="12" ry="14" fill="#c8ab8e" opacity="0.4"/>
+              <ellipse cx="30" cy="17" rx="13" ry="9" fill="#c8ab8e" opacity="0.6"/>
+              <!-- 笑顔 -->
+              <path d="M24 33 Q30 40 36 33" stroke="#9f7d63" stroke-width="2" fill="none" stroke-linecap="round"/>
+              <!-- 星 -->
+              <polygon points="42,10 43.5,14 47,14 44,16.5 45,20 42,17.5 39,20 40,16.5 37,14 40.5,14" fill="#c8ab8e" opacity="0.7" transform="scale(0.7) translate(20,5)"/>
+            </svg>
+          </div>
+          <h3 class="about__card-title">すっぴんに自信</h3>
+          <p class="about__card-text">温泉・海・スポーツ…どんなシーンでも自信を持って過ごせる。アートメイクが日常に自由をもたらします。</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MENU ========== -->
+  <section class="menu" id="menu">
+    <div class="menu__inner container">
+      <div class="section-header fade-in">
+        <p class="section-label">Menu</p>
+        <h2 class="section-title">施術メニュー</h2>
+        <p class="section-desc">お客様一人ひとりに合わせた、オーダーメイドのアートメイク</p>
+      </div>
+      <div class="menu__grid">
+
+        <!-- 眉 -->
+        <article class="menu__card fade-in">
+          <div class="menu__card-img">
+            <div class="menu__card-img-inner menu__card-img--brow">
+              <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+                <rect width="320" height="200" fill="#fdf8f4"/>
+                <ellipse cx="160" cy="100" rx="90" ry="60" fill="#f5efe8"/>
+                <!-- 眉のイラスト -->
+                <path d="M80 95 Q110 78 140 82 Q160 80 180 85 Q200 82 230 88 Q245 90 240 95 Q225 88 200 90 Q175 93 155 91 Q135 89 110 94 Q90 100 80 95Z" fill="#5c3d2e" opacity="0.75"/>
+                <path d="M82 94 Q105 82 135 83 Q155 82 175 86 Q195 83 228 89" stroke="#5c3d2e" stroke-width="1" fill="none" opacity="0.3"/>
+                <!-- テキスト装飾 -->
+                <text x="160" y="160" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-size="18" fill="#c8ab8e" letter-spacing="6" opacity="0.6">EYEBROW</text>
+              </svg>
+            </div>
+          </div>
+          <div class="menu__card-body">
+            <p class="menu__card-label">Most Popular</p>
+            <h3 class="menu__card-title">眉アートメイク</h3>
+            <p class="menu__card-text">骨格に合わせた自然なデザイン。毛並みを一本一本描くことで、まるで地毛のような仕上がりに。</p>
+            <p class="menu__card-price">¥55,000<span>〜（税込）</span></p>
+            <a href="#cta" class="menu__card-btn">詳しく見る</a>
+          </div>
+        </article>
+
+        <!-- リップ -->
+        <article class="menu__card fade-in fade-in--delay1">
+          <div class="menu__card-img">
+            <div class="menu__card-img-inner menu__card-img--lip">
+              <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+                <rect width="320" height="200" fill="#fdf8f4"/>
+                <ellipse cx="160" cy="100" rx="90" ry="60" fill="#fef0ec"/>
+                <!-- リップのイラスト -->
+                <path d="M100 95 Q130 78 160 80 Q190 78 220 95 Q200 125 160 128 Q120 125 100 95Z" fill="#d4897a" opacity="0.8"/>
+                <path d="M100 95 Q130 105 160 103 Q190 105 220 95" stroke="#c87060" stroke-width="1.5" fill="none" opacity="0.6"/>
+                <!-- キューピッドボウ -->
+                <path d="M130 88 Q145 82 160 85 Q175 82 190 88" stroke="#c87060" stroke-width="1.5" fill="none" opacity="0.5"/>
+                <text x="160" y="165" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-size="18" fill="#c8ab8e" letter-spacing="6" opacity="0.6">LIP</text>
+              </svg>
+            </div>
+          </div>
+          <div class="menu__card-body">
+            <p class="menu__card-label">Recommended</p>
+            <h3 class="menu__card-title">リップアートメイク</h3>
+            <p class="menu__card-text">血色感のある上品な唇へ。くすみや色素薄い唇にも自然なツヤと色みをプラス。</p>
+            <p class="menu__card-price">¥66,000<span>〜（税込）</span></p>
+            <a href="#cta" class="menu__card-btn">詳しく見る</a>
+          </div>
+        </article>
+
+        <!-- アイライン -->
+        <article class="menu__card fade-in fade-in--delay2">
+          <div class="menu__card-img">
+            <div class="menu__card-img-inner menu__card-img--liner">
+              <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+                <rect width="320" height="200" fill="#fdf8f4"/>
+                <ellipse cx="160" cy="100" rx="90" ry="60" fill="#f5efe8"/>
+                <!-- 目のイラスト -->
+                <path d="M95 100 Q130 72 165 75 Q195 72 225 100 Q195 128 165 125 Q130 128 95 100Z" fill="#fff"/>
+                <ellipse cx="163" cy="100" rx="22" ry="22" fill="#5c3d2e"/>
+                <ellipse cx="163" cy="100" rx="15" ry="15" fill="#2a1a0e"/>
+                <ellipse cx="169" cy="94" rx="6" ry="6" fill="#fff" opacity="0.5"/>
+                <!-- アイライン -->
+                <path d="M95 100 Q130 112 165 110 Q195 112 225 100" stroke="#2a1a0e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.8"/>
+                <path d="M225 100 Q232 95 235 90" stroke="#2a1a0e" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.7"/>
+                <text x="160" y="168" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-size="18" fill="#c8ab8e" letter-spacing="3" opacity="0.6">EYE LINE</text>
+              </svg>
+            </div>
+          </div>
+          <div class="menu__card-body">
+            <p class="menu__card-label">New</p>
+            <h3 class="menu__card-title">アイラインアートメイク</h3>
+            <p class="menu__card-text">自然に目元を美しく。目力アップしながらもナチュラルな印象をキープできる上品な仕上がり。</p>
+            <p class="menu__card-price">¥44,000<span>〜（税込）</span></p>
+            <a href="#cta" class="menu__card-btn">詳しく見る</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== REASON ========== -->
+  <section class="reason" id="reason">
+    <div class="reason__inner container">
+      <div class="section-header fade-in">
+        <p class="section-label">Why Choose Us</p>
+        <h2 class="section-title">選ばれる理由</h2>
+      </div>
+      <div class="reason__grid">
+
+        <div class="reason__item fade-in">
+          <div class="reason__num">01</div>
+          <div class="reason__content">
+            <h3 class="reason__title">経験豊富なアーティスト</h3>
+            <p class="reason__text">施術実績1,000件以上。韓国をはじめ国内外の最新技術を習得したアーティストが担当します。</p>
+          </div>
+        </div>
+
+        <div class="reason__item fade-in fade-in--delay1">
+          <div class="reason__num">02</div>
+          <div class="reason__content">
+            <h3 class="reason__title">安心・安全な施術環境</h3>
+            <p class="reason__text">医療機関に準じた衛生管理を徹底。使用する色素はオーガニック成分使用で肌に優しく安全です。</p>
+          </div>
+        </div>
+
+        <div class="reason__item fade-in fade-in--delay2">
+          <div class="reason__num">03</div>
+          <div class="reason__content">
+            <h3 class="reason__title">自然な仕上がりへのこだわり</h3>
+            <p class="reason__text">「いかにも」ではなく「地で綺麗」な仕上がりを追求。すっぴんでも褒められる自然美を実現します。</p>
+          </div>
+        </div>
+
+        <div class="reason__item fade-in fade-in--delay3">
+          <div class="reason__num">04</div>
+          <div class="reason__content">
+            <h3 class="reason__title">丁寧なカウンセリング</h3>
+            <p class="reason__text">施術前に十分な時間をかけてご要望をヒアリング。お客様の理想を叶えるデザインをご提案します。</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== VOICE ========== -->
+  <section class="voice">
+    <div class="voice__inner container">
+      <div class="section-header fade-in">
+        <p class="section-label">Voice</p>
+        <h2 class="section-title">お客様の声</h2>
+      </div>
+      <div class="voice__grid">
+
+        <div class="voice__card fade-in">
+          <div class="voice__stars">★★★★★</div>
+          <p class="voice__text">「眉の形がコンプレックスだったのですが、自然で理想的な形に仕上げていただきました。毎朝の時短にもなり、大満足です！」</p>
+          <p class="voice__name">30代 / 会社員</p>
+        </div>
+
+        <div class="voice__card fade-in fade-in--delay1">
+          <div class="voice__stars">★★★★★</div>
+          <p class="voice__text">「リップアートメイクで血色感が出て、すっぴんでも顔色が明るく見えるようになりました。施術中も丁寧に対応していただけて安心でした。」</p>
+          <p class="voice__name">20代 / 美容師</p>
+        </div>
+
+        <div class="voice__card fade-in fade-in--delay2">
+          <div class="voice__stars">★★★★★</div>
+          <p class="voice__text">「カウンセリングでしっかり時間をとってもらえたので、初めてでも安心して施術を受けられました。仕上がりが自然でとても気に入っています。」</p>
+          <p class="voice__name">40代 / 主婦</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA ========== -->
+  <section class="cta" id="cta">
+    <div class="cta__inner container">
+      <div class="cta__content fade-in">
+        <p class="cta__label">Reservation & Consultation</p>
+        <h2 class="cta__title">
+          まずは無料<br>カウンセリングから
+        </h2>
+        <p class="cta__text">ご不安なことやご要望など、何でもお気軽にご相談ください。<br>専門スタッフが丁寧にご対応いたします。</p>
+        <div class="cta__btns">
+          <a href="#" class="btn btn--glass">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            WEB予約
+          </a>
+          <a href="#" class="btn btn--glass">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            LINE相談
+          </a>
+        </div>
+        <p class="cta__note">※ 施術当日も無料カウンセリングを実施しています</p>
+      </div>
+    </div>
+    <div class="cta__bg-deco"></div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer__inner container">
+      <div class="footer__logo">
+        <span class="footer__logo-en">ARTE BEAUTÉ</span>
+        <span class="footer__logo-ja">アートメイク専門クリニック</span>
+      </div>
+      <nav class="footer__nav">
+        <ul>
+          <li><a href="#about">特徴</a></li>
+          <li><a href="#menu">メニュー</a></li>
+          <li><a href="#reason">選ばれる理由</a></li>
+          <li><a href="#cta">ご予約</a></li>
+        </ul>
+      </nav>
+      <p class="footer__copy">© 2024 ARTE BEAUTÉ. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
